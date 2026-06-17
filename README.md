@@ -8,6 +8,8 @@ A corrosion engineer who works with corrosion to help keep the ship at tip top c
 
 #### 1.3: More just means MOAR
 
+- **(1.3.2)**: Updated DialogueMachine to 0.21ef to fix a dialogue issue
+
 - **(1.3.1)**: Set limited 5 to every healing card to prevent sandbagging and added an option to disable it
 
 - **(1.3.0)**
