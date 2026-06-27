@@ -6,7 +6,15 @@ A corrosion engineer who works with corrosion to help keep the ship at tip top c
 
 ### PUBLIC
 
+#### 1.4: The Yappening
+
+- **(1.4)** Dialogue dialogue dialogue dialogue!
+  - **dev.2*: Finished newly added card dialogues
+  - **dev.1**: Updated C# version to 14... because I can.
+
 #### 1.3: More just means MOAR
+
+- **(1.3.3)**: Updated DialogueMachine to 0.22 to actually fix the event dialogue issue
 
 - **(1.3.2)**: Updated DialogueMachine to 0.21ef to fix a dialogue issue
 
