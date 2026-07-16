@@ -88,6 +88,12 @@ public class BakedHull : Card, IRegisterable, IHasCustomCardTraits
                     new(new QMulti(allPresent: [AmPeri, AmIlleana])),
                     new(AmPeri, "mad", "Oh no, not in my ship, turn that off."),
                     new(AmIlleana, "explain", "Give it time."),
+
+                    new(new QMulti(allPresents:[AmCat], a => a.nonePresent = [AmIlleana])),
+                    new(AmCat, "mad", "Why did I bother?"),
+
+                    new(new QMulti(allPresents:[AmCat], a => a.nonePresent = [AmIlleana])),
+                    new(AmCat, "squint", "Who wrote this recipe? It's barely legible!")
                 ]
             }},
             {"IlleanaIsCurrentlyBakingACake", new(){
@@ -96,6 +102,23 @@ public class BakedHull : Card, IRegisterable, IHasCustomCardTraits
                 oncePerCombatTags = ["IlleanaIsInTheMiddleOfBakingACake"],
                 lookup = [ "bakingAHullIntermission" ],
                 dialogue = [
+                    new(new QMulti()),
+                    new(AmIlleana, "Halfway done!"),
+
+                    new(new QMulti()),
+                    new(AmIlleana, "sly", "It's coming along very nicely."),
+
+                    new(new QMulti()),
+                    new(AmIlleana, "We're nearly... halfway there!"),
+
+                    new(new QMulti()),
+                    new(AmIlleana, "explain", "Don't mind the smell. It's probably safe."),
+
+                    new(new QMulti(allPresents: [AmCat], a => a.nonePresent = [AmIlleana])),
+                    new(AmCat, "squint", "When did we get here?"),
+
+                    new(new QMulti(allPresents: [AmCat], a => a.nonePresent = [AmIlleana])),
+                    new(AmCat, "Somehow it's working out.")
                 ]
             }},
             {"IlleanaIsDoneBakingACake", new(){
