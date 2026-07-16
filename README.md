@@ -9,7 +9,7 @@ A corrosion engineer who works with corrosion to help keep the ship at tip top c
 #### 1.4: The Yappening
 
 - **(1.4)** Dialogue dialogue dialogue dialogue!
-  - **dev.2*: Finished newly added card dialogues
+  - **dev.2**: Working on newly added card dialogues
   - **dev.1**: Updated C# version to 14... because I can.
 
 #### 1.3: More just means MOAR

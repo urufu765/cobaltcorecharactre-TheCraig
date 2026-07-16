@@ -24,10 +24,24 @@ public class ABakeACake : CardAction
         if (card is BakedHull bh)
         {
             bool incremented = false;
+            if (bh.Uses == 0)
+            {
+                c.Queue(new ADummyAction
+                {
+                    dialogueSelector = ".bakingAHullBegins"
+                });
+            }
 
             // Increments if below limit
             if (bh.Uses < bh.Limit)
             {
+                if (bh.Uses == bh.Limit / 2)
+                {
+                    c.Queue(new ADummyAction
+                    {
+                        dialogueSelector = ".bakingAHullIntermission"
+                    });
+                }
                 bh.Uses++;
                 incremented = true;
             }
@@ -47,14 +61,16 @@ public class ABakeACake : CardAction
                         c.Queue(new AHeal
                         {
                             healAmount = amount,
-                            targetPlayer = true
+                            targetPlayer = true,
+                            dialogueSelector = ".bakingAHullComplete"
                         });
                     }
                     if (destroyOnCompletion)
                     {
                         c.Queue(new ADestroyCard
                         {
-                            uuid = uuid
+                            uuid = uuid,
+                            dialogueSelector = ".bakingAHullDouble"
                         });
                     }
                     if (drawOnCompletion)
@@ -62,6 +78,13 @@ public class ABakeACake : CardAction
                         c.Queue(new ADrawCard
                         {
                             count = drawAmount
+                        });
+                    }
+                    if (constantReward)
+                    {
+                        c.Queue(new ADummyAction
+                        {
+                            dialogueSelector = ".bakingAHullConstantBenefit"
                         });
                     }
                 }
@@ -73,7 +96,8 @@ public class ABakeACake : CardAction
                         c.Queue(new AHeal
                         {
                             healAmount = amount,
-                            targetPlayer = true
+                            targetPlayer = true,
+                            dialogueSelector = ".bakingAHullUpgradable"
                         });
                     }
                     if (refundAfterCompletion)

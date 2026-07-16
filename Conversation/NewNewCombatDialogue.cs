@@ -804,7 +804,6 @@ internal class NewNewCombatDialogue : IRegisterable
                     new(AmIlleana, "Engines boosted, full throttle!")
                 ]
             }},
-
             // {"", new(){
 
             //     dialogue = [
